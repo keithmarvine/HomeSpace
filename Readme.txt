@@ -1,6 +1,3 @@
-Thanks for downloading this template!
+This is my HomeSpace
 
-Template Name: HomeSpace
-Template URL: https://bootstrapmade.com/homespace-bootstrap-real-estate-template/
-Author: BootstrapMade.com
-License: https://bootstrapmade.com/license/
+It is created using html, css and bootstrap.
